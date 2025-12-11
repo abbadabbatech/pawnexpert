@@ -1,0 +1,55 @@
+# General
+.DS_Store
+.checkstyle
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Node.js / Backend
+node_modules/
+npm-debug.log
+yarn-error.log
+backend/dist/
+backend/coverage/
+backend/.env
+.env
+.env.*
+
+# Flutter / Frontend
+.dart_tool/
+.packages
+.pub/
+build/
+frontend/build/
+frontend/.dart_tool/
+frontend/.packages
+frontend/.pub/
+
+# Android
+android/gradle/
+android/gradlew
+android/gradlew.bat
+android/local.properties
+android/app/build/
+android/.gradle/
+
+# iOS
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/Flutter/app.flx
+ios/Flutter/app.zip
+ios/Flutter/flutter_assets/
+ios/Podfile.lock
+ios/Pods/
+ios/.symlinks/
+
+# Web directory
+web/build/
+
+# Database Dumps (Good practice to ignore large dumps)
+*.sql
+*.sqlite
+
+# Local Script Generated files
+pawnshop_dump.sql
